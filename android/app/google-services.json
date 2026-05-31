@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "549633947261",
+    "project_id": "eventospoplas",
+    "storage_bucket": "eventospoplas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:549633947261:android:ea760157abb478453b6314",
+        "android_client_info": {
+          "package_name": "com.example.eventospoplas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoICJgw27j7a-dmDm9321qBtMtuJrZJRc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
